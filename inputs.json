@@ -1,0 +1,1857 @@
+[
+  {
+    "value": {
+      "items": [
+        "MIT-licensed JSON parser library with SPDX identifier, no transitive dependencies, implements standard JSON spec. Used by thousands of projects. Multiple active maintainers. Code is 500 lines, well-documented, easy to fork. Similar libraries available (Jackson, GSON, etc.).",
+        "Apache 2.0 license, well-maintained by one developer. No corporate backing. 10,000 daily active users. No competitors. Functionality is non-critical. Code is 2,000 lines, well-documented, forkable."
+      ],
+      "project_context": {
+        "project_type": "proprietary",
+        "platform_commitment": "multi_cloud",
+        "project_maturity": "production",
+        "criticality": "important"
+      }
+    },
+    "compiledTasks": [
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "MIT-licensed JSON parser library with SPDX identifier, no transitive dependencies, implements standard JSON spec. Used by thousands of projects. Multiple active maintainers. Code is 500 lines, well-documented, easy to fork. Similar libraries available (Jackson, GSON, etc.).",
+            "project_context": {
+              "project_type": "proprietary",
+              "project_license": "unknown",
+              "platform_commitment": "binary-distribution",
+              "project_maturity": "active-development",
+              "criticality": "moderate"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "Apache 2.0 license, well-maintained by one developer. No corporate backing. 10,000 daily active users. No competitors. Functionality is non-critical. Code is 2,000 lines, well-documented, forkable.",
+            "project_context": {
+              "project_type": "proprietary",
+              "project_license": "unknown",
+              "platform_commitment": "binary-distribution",
+              "project_maturity": "active-development",
+              "criticality": "moderate"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ],
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "MIT-licensed JSON parser library with SPDX identifier, no transitive dependencies, implements standard JSON spec. Used by thousands of projects. Multiple active maintainers. Code is 500 lines, well-documented, easy to fork. Similar libraries available (Jackson, GSON, etc.).",
+            "project_context": {
+              "project_type": "monolith",
+              "platform_commitment": "multi_cloud",
+              "project_maturity": "early_stage",
+              "criticality": "production"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "Apache 2.0 license, well-maintained by one developer. No corporate backing. 10,000 daily active users. No competitors. Functionality is non-critical. Code is 2,000 lines, well-documented, forkable.",
+            "project_context": {
+              "project_type": "monolith",
+              "platform_commitment": "multi_cloud",
+              "project_maturity": "early_stage",
+              "criticality": "production"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ],
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "MIT-licensed JSON parser library with SPDX identifier, no transitive dependencies, implements standard JSON spec. Used by thousands of projects. Multiple active maintainers. Code is 500 lines, well-documented, easy to fork. Similar libraries available (Jackson, GSON, etc.).",
+            "project_context": {
+              "project_type": "startup_mvp",
+              "platform_commitment": "moderately_committed",
+              "project_maturity": "active_development",
+              "criticality": "operational"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "Apache 2.0 license, well-maintained by one developer. No corporate backing. 10,000 daily active users. No competitors. Functionality is non-critical. Code is 2,000 lines, well-documented, forkable.",
+            "project_context": {
+              "project_type": "startup_mvp",
+              "platform_commitment": "moderately_committed",
+              "project_maturity": "active_development",
+              "criticality": "operational"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ]
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "items": [
+        "GPLv3-licensed database library with strong copyleft. Proprietary data serialization format. Single maintainer.",
+        "AGPL3-licensed analytics platform. Network copyleft triggers on SaaS use. Mature community, multiple maintainers."
+      ],
+      "project_context": {
+        "project_type": "proprietary",
+        "platform_commitment": "aws_locked_in",
+        "project_maturity": "production",
+        "criticality": "mission_critical"
+      }
+    },
+    "compiledTasks": [
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "GPLv3-licensed database library with strong copyleft. Proprietary data serialization format. Single maintainer.",
+            "project_context": {
+              "project_type": "proprietary",
+              "project_license": "unknown",
+              "platform_commitment": "binary-distribution",
+              "project_maturity": "active-development",
+              "criticality": "core"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "AGPL3-licensed analytics platform. Network copyleft triggers on SaaS use. Mature community, multiple maintainers.",
+            "project_context": {
+              "project_type": "proprietary",
+              "project_license": "unknown",
+              "platform_commitment": "binary-distribution",
+              "project_maturity": "active-development",
+              "criticality": "core"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ],
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "GPLv3-licensed database library with strong copyleft. Proprietary data serialization format. Single maintainer.",
+            "project_context": {
+              "project_type": "monolith",
+              "platform_commitment": "aws_only",
+              "project_maturity": "early_stage",
+              "criticality": "critical"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "AGPL3-licensed analytics platform. Network copyleft triggers on SaaS use. Mature community, multiple maintainers.",
+            "project_context": {
+              "project_type": "monolith",
+              "platform_commitment": "aws_only",
+              "project_maturity": "early_stage",
+              "criticality": "critical"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ],
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "GPLv3-licensed database library with strong copyleft. Proprietary data serialization format. Single maintainer.",
+            "project_context": {
+              "project_type": "startup_mvp",
+              "platform_commitment": "locked_in",
+              "project_maturity": "active_development",
+              "criticality": "mission_critical"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "AGPL3-licensed analytics platform. Network copyleft triggers on SaaS use. Mature community, multiple maintainers.",
+            "project_context": {
+              "project_type": "startup_mvp",
+              "platform_commitment": "locked_in",
+              "project_maturity": "active_development",
+              "criticality": "mission_critical"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ]
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "items": [
+        "LGPLv2.1-licensed ORM with proprietary query DSL. 5 active maintainers. 20+ alternative ORMs.",
+        "React framework. MIT licensed. Massive community with 100+ core maintainers.",
+        "Apache 2.0 JSON schema validator. 15 active maintainers. Implements IETF standard."
+      ],
+      "project_context": {
+        "project_type": "saas",
+        "platform_commitment": "flexible",
+        "project_maturity": "production",
+        "criticality": "important"
+      }
+    },
+    "compiledTasks": [
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "LGPLv2.1-licensed ORM with proprietary query DSL. 5 active maintainers. 20+ alternative ORMs.",
+            "project_context": {
+              "project_type": "proprietary",
+              "project_license": "unknown",
+              "platform_commitment": "saas",
+              "project_maturity": "active-development",
+              "criticality": "moderate"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "React framework. MIT licensed. Massive community with 100+ core maintainers.",
+            "project_context": {
+              "project_type": "proprietary",
+              "project_license": "unknown",
+              "platform_commitment": "saas",
+              "project_maturity": "active-development",
+              "criticality": "moderate"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "Apache 2.0 JSON schema validator. 15 active maintainers. Implements IETF standard.",
+            "project_context": {
+              "project_type": "proprietary",
+              "project_license": "unknown",
+              "platform_commitment": "saas",
+              "project_maturity": "active-development",
+              "criticality": "moderate"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ],
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "LGPLv2.1-licensed ORM with proprietary query DSL. 5 active maintainers. 20+ alternative ORMs.",
+            "project_context": {
+              "project_type": "data_pipeline",
+              "platform_commitment": "agnostic",
+              "project_maturity": "early_stage",
+              "criticality": "production"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "React framework. MIT licensed. Massive community with 100+ core maintainers.",
+            "project_context": {
+              "project_type": "data_pipeline",
+              "platform_commitment": "agnostic",
+              "project_maturity": "early_stage",
+              "criticality": "production"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "Apache 2.0 JSON schema validator. 15 active maintainers. Implements IETF standard.",
+            "project_context": {
+              "project_type": "data_pipeline",
+              "platform_commitment": "agnostic",
+              "project_maturity": "early_stage",
+              "criticality": "production"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ],
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "LGPLv2.1-licensed ORM with proprietary query DSL. 5 active maintainers. 20+ alternative ORMs.",
+            "project_context": {
+              "project_type": "web_service",
+              "platform_commitment": "flexible",
+              "project_maturity": "active_development",
+              "criticality": "operational"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "React framework. MIT licensed. Massive community with 100+ core maintainers.",
+            "project_context": {
+              "project_type": "web_service",
+              "platform_commitment": "flexible",
+              "project_maturity": "active_development",
+              "criticality": "operational"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "Apache 2.0 JSON schema validator. 15 active maintainers. Implements IETF standard.",
+            "project_context": {
+              "project_type": "web_service",
+              "platform_commitment": "flexible",
+              "project_maturity": "active_development",
+              "criticality": "operational"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ]
+    ],
+    "outputLength": 3
+  },
+  {
+    "value": {
+      "items": [
+        "Utility library with no explicit license declaration. Unclear copyright holder.",
+        "Custom-built library from academic project. No clear license. No alternatives. Proprietary binary data format.",
+        "LGPL-licensed cryptography library. Includes components subject to export control regulations."
+      ],
+      "project_context": {
+        "project_type": "embedded",
+        "platform_commitment": "on_premise",
+        "project_maturity": "beta",
+        "criticality": "critical"
+      }
+    },
+    "compiledTasks": [
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "Utility library with no explicit license declaration. Unclear copyright holder.",
+            "project_context": {
+              "project_type": "proprietary",
+              "project_license": "unknown",
+              "platform_commitment": "binary-distribution",
+              "project_maturity": "active-development",
+              "criticality": "core"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "Custom-built library from academic project. No clear license. No alternatives. Proprietary binary data format.",
+            "project_context": {
+              "project_type": "proprietary",
+              "project_license": "unknown",
+              "platform_commitment": "binary-distribution",
+              "project_maturity": "active-development",
+              "criticality": "core"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "LGPL-licensed cryptography library. Includes components subject to export control regulations.",
+            "project_context": {
+              "project_type": "proprietary",
+              "project_license": "unknown",
+              "platform_commitment": "binary-distribution",
+              "project_maturity": "active-development",
+              "criticality": "core"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ],
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "Utility library with no explicit license declaration. Unclear copyright holder.",
+            "project_context": {
+              "project_type": "monolith",
+              "platform_commitment": "multi_cloud",
+              "project_maturity": "early_stage",
+              "criticality": "critical"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "Custom-built library from academic project. No clear license. No alternatives. Proprietary binary data format.",
+            "project_context": {
+              "project_type": "monolith",
+              "platform_commitment": "multi_cloud",
+              "project_maturity": "early_stage",
+              "criticality": "critical"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "LGPL-licensed cryptography library. Includes components subject to export control regulations.",
+            "project_context": {
+              "project_type": "monolith",
+              "platform_commitment": "multi_cloud",
+              "project_maturity": "early_stage",
+              "criticality": "critical"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ],
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "Utility library with no explicit license declaration. Unclear copyright holder.",
+            "project_context": {
+              "project_type": "web_service",
+              "platform_commitment": "moderately_committed",
+              "project_maturity": "active_development",
+              "criticality": "operational"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "Custom-built library from academic project. No clear license. No alternatives. Proprietary binary data format.",
+            "project_context": {
+              "project_type": "web_service",
+              "platform_commitment": "moderately_committed",
+              "project_maturity": "active_development",
+              "criticality": "operational"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "LGPL-licensed cryptography library. Includes components subject to export control regulations.",
+            "project_context": {
+              "project_type": "web_service",
+              "platform_commitment": "moderately_committed",
+              "project_maturity": "active_development",
+              "criticality": "operational"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ]
+    ],
+    "outputLength": 3
+  },
+  {
+    "value": {
+      "items": [
+        "MIT-licensed Redis driver. Implements standard RESP protocol. Platform-agnostic. Multiple maintainers. Many alternatives.",
+        "Apache 2.0 gRPC framework. Multi-language support. Standard Protobuf serialization. Large community."
+      ],
+      "project_context": {
+        "project_type": "proprietary",
+        "platform_commitment": "multi_cloud",
+        "project_maturity": "mature",
+        "criticality": "important"
+      }
+    },
+    "compiledTasks": [
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "MIT-licensed Redis driver. Implements standard RESP protocol. Platform-agnostic. Multiple maintainers. Many alternatives.",
+            "project_context": {
+              "project_type": "proprietary",
+              "project_license": "unknown",
+              "platform_commitment": "binary-distribution",
+              "project_maturity": "production",
+              "criticality": "moderate"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "Apache 2.0 gRPC framework. Multi-language support. Standard Protobuf serialization. Large community.",
+            "project_context": {
+              "project_type": "proprietary",
+              "project_license": "unknown",
+              "platform_commitment": "binary-distribution",
+              "project_maturity": "production",
+              "criticality": "moderate"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ],
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "MIT-licensed Redis driver. Implements standard RESP protocol. Platform-agnostic. Multiple maintainers. Many alternatives.",
+            "project_context": {
+              "project_type": "monolith",
+              "platform_commitment": "multi_cloud",
+              "project_maturity": "mature",
+              "criticality": "production"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "Apache 2.0 gRPC framework. Multi-language support. Standard Protobuf serialization. Large community.",
+            "project_context": {
+              "project_type": "monolith",
+              "platform_commitment": "multi_cloud",
+              "project_maturity": "mature",
+              "criticality": "production"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ],
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "MIT-licensed Redis driver. Implements standard RESP protocol. Platform-agnostic. Multiple maintainers. Many alternatives.",
+            "project_context": {
+              "project_type": "startup_mvp",
+              "platform_commitment": "moderately_committed",
+              "project_maturity": "maintenance",
+              "criticality": "operational"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "Apache 2.0 gRPC framework. Multi-language support. Standard Protobuf serialization. Large community.",
+            "project_context": {
+              "project_type": "startup_mvp",
+              "platform_commitment": "moderately_committed",
+              "project_maturity": "maintenance",
+              "criticality": "operational"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ]
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "items": [
+        "GPL-licensed library but company has internal fork with 100+ engineers maintaining it.",
+        "OpenSSL library. Complex licensing history. Multiple versions with different license terms.",
+        "Boost C++ libraries. Mostly Apache 2.0/MIT. Massive community. Well-maintained."
+      ],
+      "project_context": {
+        "project_type": "proprietary",
+        "platform_commitment": "on_premise",
+        "project_maturity": "mature",
+        "criticality": "mission_critical"
+      }
+    },
+    "compiledTasks": [
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "GPL-licensed library but company has internal fork with 100+ engineers maintaining it.",
+            "project_context": {
+              "project_type": "proprietary",
+              "project_license": "unknown",
+              "platform_commitment": "binary-distribution",
+              "project_maturity": "production",
+              "criticality": "core"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "OpenSSL library. Complex licensing history. Multiple versions with different license terms.",
+            "project_context": {
+              "project_type": "proprietary",
+              "project_license": "unknown",
+              "platform_commitment": "binary-distribution",
+              "project_maturity": "production",
+              "criticality": "core"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "Boost C++ libraries. Mostly Apache 2.0/MIT. Massive community. Well-maintained.",
+            "project_context": {
+              "project_type": "proprietary",
+              "project_license": "unknown",
+              "platform_commitment": "binary-distribution",
+              "project_maturity": "production",
+              "criticality": "core"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ],
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "GPL-licensed library but company has internal fork with 100+ engineers maintaining it.",
+            "project_context": {
+              "project_type": "monolith",
+              "platform_commitment": "multi_cloud",
+              "project_maturity": "mature",
+              "criticality": "critical"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "OpenSSL library. Complex licensing history. Multiple versions with different license terms.",
+            "project_context": {
+              "project_type": "monolith",
+              "platform_commitment": "multi_cloud",
+              "project_maturity": "mature",
+              "criticality": "critical"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "Boost C++ libraries. Mostly Apache 2.0/MIT. Massive community. Well-maintained.",
+            "project_context": {
+              "project_type": "monolith",
+              "platform_commitment": "multi_cloud",
+              "project_maturity": "mature",
+              "criticality": "critical"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ],
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "GPL-licensed library but company has internal fork with 100+ engineers maintaining it.",
+            "project_context": {
+              "project_type": "startup_mvp",
+              "platform_commitment": "moderately_committed",
+              "project_maturity": "maintenance",
+              "criticality": "mission_critical"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "OpenSSL library. Complex licensing history. Multiple versions with different license terms.",
+            "project_context": {
+              "project_type": "startup_mvp",
+              "platform_commitment": "moderately_committed",
+              "project_maturity": "maintenance",
+              "criticality": "mission_critical"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "Boost C++ libraries. Mostly Apache 2.0/MIT. Massive community. Well-maintained.",
+            "project_context": {
+              "project_type": "startup_mvp",
+              "platform_commitment": "moderately_committed",
+              "project_maturity": "maintenance",
+              "criticality": "mission_critical"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ]
+    ],
+    "outputLength": 3
+  },
+  {
+    "value": {
+      "items": [
+        "GPLv3 with commercial license exception available. Proprietary project needs to purchase license.",
+        "BSL 1.1 library (Business Source License). Converts to Apache 2.0 after 3 years.",
+        "Commons Clause library. Has open-source license but commons clause restricts commercialization."
+      ],
+      "project_context": {
+        "project_type": "proprietary",
+        "platform_commitment": "flexible",
+        "project_maturity": "production",
+        "criticality": "critical"
+      }
+    },
+    "compiledTasks": [
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "GPLv3 with commercial license exception available. Proprietary project needs to purchase license.",
+            "project_context": {
+              "project_type": "proprietary",
+              "project_license": "unknown",
+              "platform_commitment": "binary-distribution",
+              "project_maturity": "active-development",
+              "criticality": "core"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "BSL 1.1 library (Business Source License). Converts to Apache 2.0 after 3 years.",
+            "project_context": {
+              "project_type": "proprietary",
+              "project_license": "unknown",
+              "platform_commitment": "binary-distribution",
+              "project_maturity": "active-development",
+              "criticality": "core"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "Commons Clause library. Has open-source license but commons clause restricts commercialization.",
+            "project_context": {
+              "project_type": "proprietary",
+              "project_license": "unknown",
+              "platform_commitment": "binary-distribution",
+              "project_maturity": "active-development",
+              "criticality": "core"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ],
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "GPLv3 with commercial license exception available. Proprietary project needs to purchase license.",
+            "project_context": {
+              "project_type": "monolith",
+              "platform_commitment": "agnostic",
+              "project_maturity": "early_stage",
+              "criticality": "critical"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "BSL 1.1 library (Business Source License). Converts to Apache 2.0 after 3 years.",
+            "project_context": {
+              "project_type": "monolith",
+              "platform_commitment": "agnostic",
+              "project_maturity": "early_stage",
+              "criticality": "critical"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "Commons Clause library. Has open-source license but commons clause restricts commercialization.",
+            "project_context": {
+              "project_type": "monolith",
+              "platform_commitment": "agnostic",
+              "project_maturity": "early_stage",
+              "criticality": "critical"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ],
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "GPLv3 with commercial license exception available. Proprietary project needs to purchase license.",
+            "project_context": {
+              "project_type": "startup_mvp",
+              "platform_commitment": "flexible",
+              "project_maturity": "active_development",
+              "criticality": "operational"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "BSL 1.1 library (Business Source License). Converts to Apache 2.0 after 3 years.",
+            "project_context": {
+              "project_type": "startup_mvp",
+              "platform_commitment": "flexible",
+              "project_maturity": "active_development",
+              "criticality": "operational"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "Commons Clause library. Has open-source license but commons clause restricts commercialization.",
+            "project_context": {
+              "project_type": "startup_mvp",
+              "platform_commitment": "flexible",
+              "project_maturity": "active_development",
+              "criticality": "operational"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ]
+    ],
+    "outputLength": 3
+  },
+  {
+    "value": {
+      "items": [
+        "Cloudflare Workers runtime library. Proprietary but with OSS SDK.",
+        "AWS SDK. Proprietary Amazon service wrapper with Apache 2.0 license.",
+        "Kubernetes Go client. Apache 2.0. Large CNCF community. Excellent ecosystem."
+      ],
+      "project_context": {
+        "project_type": "proprietary",
+        "platform_commitment": "aws_locked_in",
+        "project_maturity": "production",
+        "criticality": "critical"
+      }
+    },
+    "compiledTasks": [
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "Cloudflare Workers runtime library. Proprietary but with OSS SDK.",
+            "project_context": {
+              "project_type": "proprietary",
+              "project_license": "unknown",
+              "platform_commitment": "binary-distribution",
+              "project_maturity": "active-development",
+              "criticality": "core"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "AWS SDK. Proprietary Amazon service wrapper with Apache 2.0 license.",
+            "project_context": {
+              "project_type": "proprietary",
+              "project_license": "unknown",
+              "platform_commitment": "binary-distribution",
+              "project_maturity": "active-development",
+              "criticality": "core"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "Kubernetes Go client. Apache 2.0. Large CNCF community. Excellent ecosystem.",
+            "project_context": {
+              "project_type": "proprietary",
+              "project_license": "unknown",
+              "platform_commitment": "binary-distribution",
+              "project_maturity": "active-development",
+              "criticality": "core"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ],
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "Cloudflare Workers runtime library. Proprietary but with OSS SDK.",
+            "project_context": {
+              "project_type": "monolith",
+              "platform_commitment": "aws_only",
+              "project_maturity": "early_stage",
+              "criticality": "critical"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "AWS SDK. Proprietary Amazon service wrapper with Apache 2.0 license.",
+            "project_context": {
+              "project_type": "monolith",
+              "platform_commitment": "aws_only",
+              "project_maturity": "early_stage",
+              "criticality": "critical"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "Kubernetes Go client. Apache 2.0. Large CNCF community. Excellent ecosystem.",
+            "project_context": {
+              "project_type": "monolith",
+              "platform_commitment": "aws_only",
+              "project_maturity": "early_stage",
+              "criticality": "critical"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ],
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "Cloudflare Workers runtime library. Proprietary but with OSS SDK.",
+            "project_context": {
+              "project_type": "startup_mvp",
+              "platform_commitment": "locked_in",
+              "project_maturity": "active_development",
+              "criticality": "operational"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "AWS SDK. Proprietary Amazon service wrapper with Apache 2.0 license.",
+            "project_context": {
+              "project_type": "startup_mvp",
+              "platform_commitment": "locked_in",
+              "project_maturity": "active_development",
+              "criticality": "operational"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "Kubernetes Go client. Apache 2.0. Large CNCF community. Excellent ecosystem.",
+            "project_context": {
+              "project_type": "startup_mvp",
+              "platform_commitment": "locked_in",
+              "project_maturity": "active_development",
+              "criticality": "operational"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ]
+    ],
+    "outputLength": 3
+  },
+  {
+    "value": {
+      "items": [
+        "Eslint. MIT licensed. Massive ecosystem of plugins.",
+        "TypeScript. Apache 2.0. Microsoft-backed. Core to web development."
+      ],
+      "project_context": {
+        "project_type": "open_source",
+        "platform_commitment": "flexible",
+        "project_maturity": "mature",
+        "criticality": "critical"
+      }
+    },
+    "compiledTasks": [
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "Eslint. MIT licensed. Massive ecosystem of plugins.",
+            "project_context": {
+              "project_type": "open-source",
+              "project_license": "unknown",
+              "platform_commitment": "binary-distribution",
+              "project_maturity": "production",
+              "criticality": "core"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "TypeScript. Apache 2.0. Microsoft-backed. Core to web development.",
+            "project_context": {
+              "project_type": "open-source",
+              "project_license": "unknown",
+              "platform_commitment": "binary-distribution",
+              "project_maturity": "production",
+              "criticality": "core"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ],
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "Eslint. MIT licensed. Massive ecosystem of plugins.",
+            "project_context": {
+              "project_type": "monolith",
+              "platform_commitment": "agnostic",
+              "project_maturity": "mature",
+              "criticality": "critical"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "TypeScript. Apache 2.0. Microsoft-backed. Core to web development.",
+            "project_context": {
+              "project_type": "monolith",
+              "platform_commitment": "agnostic",
+              "project_maturity": "mature",
+              "criticality": "critical"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ],
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "Eslint. MIT licensed. Massive ecosystem of plugins.",
+            "project_context": {
+              "project_type": "enterprise_platform",
+              "platform_commitment": "flexible",
+              "project_maturity": "maintenance",
+              "criticality": "operational"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "TypeScript. Apache 2.0. Microsoft-backed. Core to web development.",
+            "project_context": {
+              "project_type": "enterprise_platform",
+              "platform_commitment": "flexible",
+              "project_maturity": "maintenance",
+              "criticality": "operational"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ]
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "items": [
+        "Unpopular niche algorithm library. GPLv2 licensed. Author no longer maintains. No alternatives.",
+        "Logging utility. MIT licensed. Single function library. Multiple competitors."
+      ],
+      "project_context": {
+        "project_type": "open_source",
+        "platform_commitment": "flexible",
+        "project_maturity": "beta",
+        "criticality": "optional"
+      }
+    },
+    "compiledTasks": [
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "Unpopular niche algorithm library. GPLv2 licensed. Author no longer maintains. No alternatives.",
+            "project_context": {
+              "project_type": "open-source",
+              "project_license": "unknown",
+              "platform_commitment": "binary-distribution",
+              "project_maturity": "active-development",
+              "criticality": "peripheral"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "Logging utility. MIT licensed. Single function library. Multiple competitors.",
+            "project_context": {
+              "project_type": "open-source",
+              "project_license": "unknown",
+              "platform_commitment": "binary-distribution",
+              "project_maturity": "active-development",
+              "criticality": "peripheral"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ],
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "Unpopular niche algorithm library. GPLv2 licensed. Author no longer maintains. No alternatives.",
+            "project_context": {
+              "project_type": "monolith",
+              "platform_commitment": "agnostic",
+              "project_maturity": "early_stage",
+              "criticality": "hobby"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "Logging utility. MIT licensed. Single function library. Multiple competitors.",
+            "project_context": {
+              "project_type": "monolith",
+              "platform_commitment": "agnostic",
+              "project_maturity": "early_stage",
+              "criticality": "hobby"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ],
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "Unpopular niche algorithm library. GPLv2 licensed. Author no longer maintains. No alternatives.",
+            "project_context": {
+              "project_type": "enterprise_platform",
+              "platform_commitment": "flexible",
+              "project_maturity": "active_development",
+              "criticality": "hobby"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "Logging utility. MIT licensed. Single function library. Multiple competitors.",
+            "project_context": {
+              "project_type": "enterprise_platform",
+              "platform_commitment": "flexible",
+              "project_maturity": "active_development",
+              "criticality": "hobby"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ]
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "items": [
+        "Apache 2.0 HTTP client library with standard interface",
+        "MIT JSON parsing utility with no dependencies",
+        "GPL database driver with internal company fork",
+        "ISC-licensed testing framework with wide adoption"
+      ],
+      "project_context": {
+        "project_type": "proprietary",
+        "platform_commitment": "multi_cloud",
+        "project_maturity": "production",
+        "criticality": "critical"
+      }
+    },
+    "compiledTasks": [
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "Apache 2.0 HTTP client library with standard interface",
+            "project_context": {
+              "project_type": "proprietary",
+              "project_license": "unknown",
+              "platform_commitment": "binary-distribution",
+              "project_maturity": "active-development",
+              "criticality": "core"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "MIT JSON parsing utility with no dependencies",
+            "project_context": {
+              "project_type": "proprietary",
+              "project_license": "unknown",
+              "platform_commitment": "binary-distribution",
+              "project_maturity": "active-development",
+              "criticality": "core"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "GPL database driver with internal company fork",
+            "project_context": {
+              "project_type": "proprietary",
+              "project_license": "unknown",
+              "platform_commitment": "binary-distribution",
+              "project_maturity": "active-development",
+              "criticality": "core"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "license-compatibility-risk",
+          "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+          "input": {
+            "library_item": "ISC-licensed testing framework with wide adoption",
+            "project_context": {
+              "project_type": "proprietary",
+              "project_license": "unknown",
+              "platform_commitment": "binary-distribution",
+              "project_maturity": "active-development",
+              "criticality": "core"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ],
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "Apache 2.0 HTTP client library with standard interface",
+            "project_context": {
+              "project_type": "monolith",
+              "platform_commitment": "multi_cloud",
+              "project_maturity": "early_stage",
+              "criticality": "critical"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "MIT JSON parsing utility with no dependencies",
+            "project_context": {
+              "project_type": "monolith",
+              "platform_commitment": "multi_cloud",
+              "project_maturity": "early_stage",
+              "criticality": "critical"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "GPL database driver with internal company fork",
+            "project_context": {
+              "project_type": "monolith",
+              "platform_commitment": "multi_cloud",
+              "project_maturity": "early_stage",
+              "criticality": "critical"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "vendor-lockin-risk",
+          "commit": "cb09d9968b841328cea03441b4235d327316f933",
+          "input": {
+            "library_item": "ISC-licensed testing framework with wide adoption",
+            "project_context": {
+              "project_type": "monolith",
+              "platform_commitment": "multi_cloud",
+              "project_maturity": "early_stage",
+              "criticality": "critical"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ],
+      [
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "Apache 2.0 HTTP client library with standard interface",
+            "project_context": {
+              "project_type": "startup_mvp",
+              "platform_commitment": "moderately_committed",
+              "project_maturity": "active_development",
+              "criticality": "operational"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "MIT JSON parsing utility with no dependencies",
+            "project_context": {
+              "project_type": "startup_mvp",
+              "platform_commitment": "moderately_committed",
+              "project_maturity": "active_development",
+              "criticality": "operational"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "GPL database driver with internal company fork",
+            "project_context": {
+              "project_type": "startup_mvp",
+              "platform_commitment": "moderately_committed",
+              "project_maturity": "active_development",
+              "criticality": "operational"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        },
+        {
+          "type": "scalar.function",
+          "owner": "ObjectiveAI-claude-code-1",
+          "repository": "ecosystem-concentration-risk",
+          "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+          "input": {
+            "library_item": "ISC-licensed testing framework with wide adoption",
+            "project_context": {
+              "project_type": "startup_mvp",
+              "platform_commitment": "moderately_committed",
+              "project_maturity": "active_development",
+              "criticality": "operational"
+            }
+          },
+          "output": {
+            "$starlark": "output"
+          }
+        }
+      ]
+    ],
+    "outputLength": 4
+  }
+]

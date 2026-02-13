@@ -1,0 +1,25 @@
+{
+  "description": "Default profile",
+  "tasks": [
+    {
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "license-compatibility-risk",
+      "commit": "75981819ae63ef1be53074c82fa1e290954d9896"
+    },
+    {
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "vendor-lockin-risk",
+      "commit": "cb09d9968b841328cea03441b4235d327316f933"
+    },
+    {
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "ecosystem-concentration-risk",
+      "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b"
+    }
+  ],
+  "profile": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ]
+}

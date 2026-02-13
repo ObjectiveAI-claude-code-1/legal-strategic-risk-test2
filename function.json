@@ -1,0 +1,132 @@
+{
+  "type": "vector.function",
+  "description": "Evaluate legal and strategic risks of library adoption across three dimensions: license compatibility, vendor lock-in potential, and ecosystem concentration risk. Produces a normalized 0-1 risk score where 0 indicates disqualifying risk and 1 indicates minimal risk.",
+  "input_schema": {
+    "type": "object",
+    "description": "Input for evaluating library adoption risk",
+    "properties": {
+      "items": {
+        "type": "array",
+        "description": "Array of libraries to evaluate (minimum 2)",
+        "minItems": 2,
+        "items": {
+          "type": "string",
+          "description": "Text description of library"
+        }
+      },
+      "project_context": {
+        "type": "object",
+        "description": "Project context",
+        "properties": {
+          "project_type": {
+            "type": "string",
+            "enum": [
+              "proprietary",
+              "open_source",
+              "saas",
+              "embedded"
+            ]
+          },
+          "platform_commitment": {
+            "type": "string",
+            "enum": [
+              "aws_locked_in",
+              "multi_cloud",
+              "on_premise",
+              "flexible"
+            ]
+          },
+          "project_maturity": {
+            "type": "string",
+            "enum": [
+              "prototype",
+              "beta",
+              "production",
+              "mature"
+            ]
+          },
+          "criticality": {
+            "type": "string",
+            "enum": [
+              "optional",
+              "important",
+              "critical",
+              "mission_critical"
+            ]
+          }
+        },
+        "required": [
+          "project_type",
+          "platform_commitment",
+          "project_maturity",
+          "criticality"
+        ]
+      }
+    },
+    "required": [
+      "items",
+      "project_context"
+    ]
+  },
+  "input_maps": [
+    {
+      "$starlark": "[{'library_item': item, 'project_context': input['project_context']} for item in input['items']]"
+    },
+    {
+      "$starlark": "[{'library_item': item, 'project_context': input['project_context']} for item in input['items']]"
+    },
+    {
+      "$starlark": "[{'library_item': item, 'project_context': input['project_context']} for item in input['items']]"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "scalar.function",
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "license-compatibility-risk",
+      "commit": "75981819ae63ef1be53074c82fa1e290954d9896",
+      "map": 0,
+      "input": {
+        "$starlark": "{\n  'library_item': map['library_item'],\n  'project_context': {\n    'project_type': ('open-source' if map['project_context']['project_type'] == 'open_source' else 'proprietary'),\n    'project_license': 'unknown',\n    'platform_commitment': ('saas' if map['project_context']['project_type'] == 'saas' else 'binary-distribution'),\n    'project_maturity': ('active-development' if map['project_context']['project_maturity'] in ['prototype', 'beta', 'production'] else 'production'),\n    'criticality': ('core' if map['project_context']['criticality'] in ['mission_critical', 'critical'] else 'moderate' if map['project_context']['criticality'] == 'important' else 'peripheral')\n  }\n}"
+      },
+      "output": {
+        "$starlark": "result = output if type(output) == type([]) else [output]\ntotal = sum(result) if result else 1\n[x / total for x in result] if total > 0 else [1.0 / len(result) for _ in result]"
+      }
+    },
+    {
+      "type": "scalar.function",
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "vendor-lockin-risk",
+      "commit": "cb09d9968b841328cea03441b4235d327316f933",
+      "map": 1,
+      "input": {
+        "$starlark": "{\n  'library_item': map['library_item'],\n  'project_context': {\n    'project_type': ('monolith' if map['project_context']['project_type'] in ['proprietary', 'embedded'] else 'data_pipeline' if map['project_context']['project_type'] == 'saas' else 'monolith'),\n    'platform_commitment': ('aws_only' if map['project_context']['platform_commitment'] == 'aws_locked_in' else 'multi_cloud' if map['project_context']['platform_commitment'] in ['multi_cloud', 'on_premise'] else 'agnostic'),\n    'project_maturity': ('mature' if map['project_context']['project_maturity'] == 'mature' else 'early_stage' if map['project_context']['project_maturity'] in ['beta', 'production'] else 'prototype'),\n    'criticality': ('critical' if map['project_context']['criticality'] in ['mission_critical', 'critical'] else 'production' if map['project_context']['criticality'] == 'important' else 'hobby')\n  }\n}"
+      },
+      "output": {
+        "$starlark": "result = output if type(output) == type([]) else [output]\ntotal = sum(result) if result else 1\n[x / total for x in result] if total > 0 else [1.0 / len(result) for _ in result]"
+      }
+    },
+    {
+      "type": "scalar.function",
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "ecosystem-concentration-risk",
+      "commit": "40fb0a36a28b4f197b249bd05ae9b4e124f02d4b",
+      "map": 2,
+      "input": {
+        "$starlark": "{\n  'library_item': map['library_item'],\n  'project_context': {\n    'project_type': ('enterprise_platform' if map['project_context']['project_type'] == 'open_source' else 'startup_mvp' if map['project_context']['project_type'] == 'proprietary' else 'web_service'),\n    'platform_commitment': ('locked_in' if map['project_context']['platform_commitment'] == 'aws_locked_in' else 'moderately_committed' if map['project_context']['platform_commitment'] in ['on_premise', 'multi_cloud'] else 'flexible'),\n    'project_maturity': ('maintenance' if map['project_context']['project_maturity'] == 'mature' else 'active_development' if map['project_context']['project_maturity'] in ['beta', 'production'] else 'exploration'),\n    'criticality': ('mission_critical' if map['project_context']['criticality'] == 'mission_critical' else 'operational' if map['project_context']['criticality'] in ['important', 'critical'] else 'hobby')\n  }\n}"
+      },
+      "output": {
+        "$starlark": "result = output if type(output) == type([]) else [output]\ntotal = sum(result) if result else 1\n[x / total for x in result] if total > 0 else [1.0 / len(result) for _ in result]"
+      }
+    }
+  ],
+  "output_length": {
+    "$starlark": "len(input['items'])"
+  },
+  "input_split": {
+    "$starlark": "[{'items': [item], 'project_context': input['project_context']} for item in input['items']]"
+  },
+  "input_merge": {
+    "$starlark": "{'items': [sub['items'][0] for sub in input], 'project_context': input[0]['project_context']}"
+  }
+}
